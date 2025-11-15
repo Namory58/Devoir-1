@@ -1,0 +1,8 @@
+ .hidden {
+     display: none;
+ }
+
+ .container {
+     margin-top: 50px;
+     max-width: 400px;
+ }

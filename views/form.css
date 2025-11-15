@@ -1,0 +1,32 @@
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+  }
+
+  .rating input {
+    display: none;
+  }
+
+  .rating label {
+    font-size: 2rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .rating input:checked ~ label,
+  .rating label:hover,
+  .rating label:hover ~ label {
+    color: gold;
+  }
+
+  .question {
+    margin: 15px 0 5px;
+    font-weight: bold;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 10px 15px;
+  }
